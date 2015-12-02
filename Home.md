@@ -12,11 +12,9 @@ The we can dump the DB:
 
     $ mongodump --username username 
                 --password password 
-                --h production-db-d3.meteor.io 
+                --host production-db-d3.meteor.io 
                 --port 27017 
-                --db nes_meteor_com 
-                –-out .backups
-
+                --db nes_meteor_com
 
 #### Import db Local
 
@@ -26,6 +24,6 @@ In the initiated meteor folder, make sure you have the correct URL, by using the
 
 And in the console, enter:
 
-    $ mongorestore -h 127.0.0.1:3001 --db meteor .backups/nes_meteor_com/
+    $ mongorestore -h 127.0.0.1:3001 --db meteor dump/nes_meteor_com/
 
 Your browser should automatically update.
